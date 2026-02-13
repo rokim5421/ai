@@ -36,7 +36,7 @@ export default {
       }
 
       // 🔴 GANTI dengan API key Anda dari Google AI Studio
-      const GEMINI_API_KEY = "AIzaSyBNaroy9rb5xt8DQ3j_7bxAWrz4aV7n-xk";
+      const GEMINI_API_KEY = "";
 
       // Call Gemini API untuk generate gambar
       const geminiResponse = await fetch(
